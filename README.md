@@ -29,7 +29,7 @@
 
 | 직접 해보기 | 살펴볼 것 |
 |---|---|
-| [AI 수학 실험실](https://ourfuture-studio.github.io/math/) | 벡터·확률·최적화를 숫자와 그림으로 연결하기 |
+| [AI 수학 실험실](https://ourfuture-studio.github.io/math/) | 기초 수식과 벡터를 숫자와 그림으로 연결하기 |
 | [머신러닝 시각화](https://ourfuture-studio.github.io/viz/) | 그래프를 움직이며 모델·신경망·평가지표의 원리 살펴보기 |
 | [머신러닝 코드 실습](https://ourfuture-studio.github.io/ml/) | 작은 예제를 Python으로 실행하고 결과 비교하기 |
 | [웹 기초 실습](https://ourfuture-studio.github.io/web/) | HTML·CSS·JavaScript를 고치며 실행 화면 확인하기 |
